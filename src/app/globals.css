@@ -1,6 +1,5 @@
 @import "tailwindcss";
 
-
 /*
 sm:   <640px default  | 2cols   | 2     8     4     12
 md:   768px+          | 6cols   | 1.5   3     4.5   6
@@ -9,6 +8,9 @@ xl:   1280px+         | 8cols   | 5     7.5   10    25
 2xl:  1536px+         | 8cols   | 
 3xl:  2560px+         | 16cols  | 10    15    20    80
 */
+
+
+
 html,
 body {
   overscroll-behavior: none;
@@ -100,9 +102,8 @@ body {
 }
 
 
-
-/* ------------------------- */
 /* Reusable page padding class */
+/* ------------------------- */
 .responsive-padding-1 {
   padding-left: var(--page-pl);
   padding-top: var(--page-pt);
@@ -132,6 +133,7 @@ body {
 
 
 
+/* GRID SYSTEM */
 /* ------------------------- */
 .grid-system {
   display: grid;
@@ -140,6 +142,7 @@ body {
   row-gap: 30px;
   grid-auto-rows: 130px;
 }
+
 
 
 /* FONT FACE */
@@ -164,6 +167,8 @@ body {
   font-family: Inter, Helvetica, Arial, sans-serif;
 }
 
+
+
 /* FONT SIZE/LINE HEIGHT/WEIGHT */
 /* ------------------------- */
 @layer utilities {
@@ -187,9 +192,15 @@ body {
     font-size: 12px;
     line-height: 20px;
   }
+
+  .page-home-big-text {
+    font-weight: 500;
+  }
 }
 
 
+
+/* ANIMATION */
 /* ------------------------- */
 @keyframes draw-reveal {
   from {
