@@ -29,8 +29,12 @@ body {
 
 :root {
   /* Colors */
+  --main-design:#40DB83;
+  --main-research:#FE4E37;
+  --main-writings:#213997;
+  --main-photos:#FFD104;
   --background-design: #3B875C;
-  --background-research: #812418;
+  --background-research: #E35C2A;
   --background-writings: #2C3559;
   --background-photos: #B79A1A;
   --background-grey-1: #A9A9A9;
