@@ -8,6 +8,10 @@ const withMDX = createMDX({
 const nextConfig: NextConfig = {
   pageExtensions: ["js", "jsx", "ts", "tsx", "md", "mdx"],
 
+  outputFileTracingIncludes: {
+    "/api/cos-url": ["./src/content/*/*.mdx"],
+  },
+
   images: {
     remotePatterns: [
       {
