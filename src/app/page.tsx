@@ -21,7 +21,6 @@ export default function Home() {
             col-start-1 col-span-1 row-start-2 row-span-1
             md:col-start-1 md:col-span-1 md:row-start-1 md:row-span-1
             lg:col-start-1 lg:col-span-1 lg:row-start-1 lg:row-span-1
-            2xl:col-start-7 2xl:col-span-1 2xl:row-start-1 2xl:row-span-2
             z-10"
           // flex items-center justify-center
         >
@@ -52,8 +51,6 @@ export default function Home() {
             col-start-2 col-span-1 row-start-2 row-span-1
             md:col-start-2 md:col-span-1 md:row-start-1 md:row-span-1
             lg:col-start-2 lg:col-span-1 lg:row-start-1 lg:row-span-1
-            2xl:col-start-6 2xl:col-span-1 2xl:row-start-1 2xl:row-span-2
-            3xl:col-start-6 3xl:col-span-1 3xl:row-start-1 3xl:row-span-2
             z-10"
         >
           <Link href="/writings" style={{ color: "var(--main-writings)" }}>
@@ -84,7 +81,6 @@ export default function Home() {
             col-start-1 col-span-1 row-start-3 row-span-1
             md:col-start-3 md:col-span-1 md:row-start-1 md:row-span-1
             lg:col-start-3 lg:col-span-1 lg:row-start-1 lg:row-span-1
-            2xl:col-start-7 2xl:col-span-1 2xl:row-start-3 2xl:row-span-2
             z-10"
         >
           <Link href="/design" style={{ color: "var(--main-design)" }}>
@@ -115,7 +111,6 @@ export default function Home() {
             col-start-2 col-span-1 row-start-3 row-span-1
             md:col-start-4 md:col-span-1 md:row-start-1 md:row-span-1
             lg:col-start-4 lg:col-span-1 lg:row-start-1 lg:row-span-1
-            2xl:col-start-6 2xl:col-span-1 2xl:row-start-3 2xl:row-span-2
             z-10"
         >
           <Link href="/photos" style={{ color: "var(--main-photos)" }}>
@@ -142,12 +137,11 @@ export default function Home() {
       {/* Words */}
       <div
         className="
-
-          text-black page-home-big-text opacity-5 absolute
-          text-[24px] leading-[30px]
-          lg:text-[48px] lg:leading-[48px]
+          text-black opacity-6 absolute
+          text-[28px] leading-[30px] font-weight-600 lg:text-[48px] lg:leading-[48px]
           left-2 right-2 w-auto top-[calc(var(--page-pt)+3*(130px+30px))]
-          lg:top-2 lg:right-2 lg:left-[calc(80px+((100vw-240px-168px)/8*4)+(24px*4))]"
+          md:font-weight-600 md:top-auto md:top-[calc(var(--page-pt)+1*(130px+30px))]
+          font-weight-500 lg:top-2 lg:right-2 lg:left-[calc(80px+((100vw-240px-168px)/8*4)+(24px*4))]"
       >
         <p>
           The new epoch calls for a more humane society, one that defies the
@@ -170,7 +164,8 @@ export default function Home() {
         className="
           absolute
           top-0 left-0
-          lg:bottom-20 lg:left-2"
+          md:top-auto md:bottom-10 md:left-2
+          lg:top-auto lg:bottom-10 lg:left-2"
       >
         <path
           d="M165 0V130.5L104.211 174H0V34.8L60.7895 0H165ZM34.7368 80.475C55.1205 80.475 71.6447 97.0294 71.6447 117.45C71.6447 137.871 55.1205 154.425 34.7368 154.425V158.775C57.5186 158.775 75.9868 140.274 75.9868 117.45C75.9868 94.6264 57.5186 76.125 34.7368 76.125V80.475ZM102.039 104.4C102.039 120.016 114.676 132.675 130.263 132.675C145.85 132.675 158.487 120.016 158.487 104.4H154.145C154.145 117.614 143.453 128.325 130.263 128.325C117.074 128.325 106.382 117.614 106.382 104.4H102.039ZM141.754 84.1878L154.78 97.2382L157.851 94.1618L144.825 81.1122L141.754 84.1878ZM95.5263 6.525C46.3657 6.525 6.51316 46.45 6.51316 95.7H10.8553C10.8553 48.8524 48.7638 10.875 95.5263 10.875C118.927 10.875 140.106 20.3858 155.433 35.76L158.504 32.6845C142.395 16.5269 120.125 6.525 95.5263 6.525ZM130.263 52.2C120.671 52.2 112.895 59.9902 112.895 69.6C112.895 79.2098 120.671 87 130.263 87C139.856 87 147.632 79.2098 147.632 69.6C147.632 59.9902 139.856 52.2 130.263 52.2ZM130.263 56.55C137.457 56.55 143.289 62.3927 143.289 69.6C143.289 76.8073 137.457 82.65 130.263 82.65C123.069 82.65 117.237 76.8073 117.237 69.6C117.237 62.3927 123.069 56.55 130.263 56.55ZM130.263 60.9C125.467 60.9 121.579 64.7952 121.579 69.6C121.579 74.4049 125.467 78.3 130.263 78.3C135.059 78.3 138.947 74.4049 138.947 69.6C138.947 64.7952 135.059 60.9 130.263 60.9ZM130.263 65.25C132.661 65.25 134.605 67.1976 134.605 69.6C134.605 72.0024 132.661 73.95 130.263 73.95C127.865 73.95 125.921 72.0024 125.921 69.6C125.921 67.1976 127.865 65.25 130.263 65.25ZM102.675 45.0378L115.701 58.0878L118.772 55.0122L105.746 41.9622L102.675 45.0378Z"
