@@ -46,7 +46,7 @@ export default function WritingsPageClient({ articles }: Props) {
             slug={article.slug}
             title={article.title}
             date={article.date}
-            image={article.cover ?? ""}
+            // image={article.cover ?? ""}
           />
         ))}
       </section>

@@ -16,7 +16,7 @@ export default function ResearchItem({ slug, title, date }: Props) {
         text-white"
     >
       <h2
-        className="page-semi-title-font font-[520] opacity-80
+        className="page-semi-title-font font-[500] opacity-90
         text-[34px] leading-[40px] 
         3xl:text-[60px] 3xl:leading-[80px]"
       >
