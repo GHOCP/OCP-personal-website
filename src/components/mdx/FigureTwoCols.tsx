@@ -15,7 +15,7 @@ export default function FigureWithBgThreeCols({ srcs = "", alts = "", captions =
   return (
     <ul
       className="
-        col-span-2 row-span-4
+        col-span-2 row-span-5
         md:col-span-4 md:col-start-2 md:row-span-2 
         lg:col-span-6 lg:col-start-2 lg:row-span-3
         3xl:col-span-12 3xl:col-start-3 3xl:row-span-4
@@ -23,15 +23,9 @@ export default function FigureWithBgThreeCols({ srcs = "", alts = "", captions =
         md:grid-cols-2 lg:grid-cols-2 3xl:grid-cols-2"
     >
       {srcArray.map((src, index) => (
-        <li
-          key={src}
-          className="h-[290px] md:h-[290px] lg:h-[450px] 3xl:h-[610]"
-        >
-          <figure
-            className="relative row-span-2 lg:col-span-1 h-full flex items-center justify-center"
-            // style={{ backgroundColor: bgcolor }}
-          >
-            <div className="w-full h-full flex items-center justify-center">
+        <li key={src}>
+          <figure className="grid grid-cols-1 gap-y-[30px]">
+            <div className="w-full h-[290px] lg:h-[450px] 3xl:h-[610] flex items-center justify-center">
               <LightboxImage
                 src={src}
                 alt={altArray[index] || ""}
@@ -41,17 +35,7 @@ export default function FigureWithBgThreeCols({ srcs = "", alts = "", captions =
             </div>
 
             {captionArray[index] && (
-              <figcaption
-                className="
-                  text-(--text-caption-color) 
-                  page-nav-size 
-                  w-[50%]
-                  absolute 
-                  left-0 
-                  bottom-[-40px] 
-                  transform 
-                  -translate-y-full"
-              >
+              <figcaption className="w-[50%] mx-auto text-(--text-caption-color) page-nav-size">
                 {captionArray[index]}
               </figcaption>
             )}
